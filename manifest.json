@@ -25,12 +25,12 @@
             "sha256": "de6740b9d692b0d3f5a244fb28f62ccd3103b8a1910551ecc79866bbf659c586"
         },
         {
-            "ruta": "anuncios/2026-12-08_369567ccbe28.png",
+            "ruta": "anuncios/2026-12-08_86606839ff4b.png",
             "titulo": "F5 TIENE UN DESCUENTO APROVECHA!",
             "descripcion": "TENEMOS OFERTAS ESPECIALES PARA NAVIDAD!\r\nWHATSAPP - 77370216\r\nFACEBOOK\r\nhttps://www.facebook.com/F5consultoriamarketing",
             "fecha": "2026-12-08",
-            "tamano": "large",
-            "sha256": "0007781a09c8cc3d4236cdedd08be3f51b93d46ed384126471d5b77a7a4b4617"
+            "tamano": "small",
+            "sha256": "79e25afbdcdac93a6819b5cdc2c02d99aa1055831e8eec93d1140852e12ec1b9"
         }
     ]
 }
