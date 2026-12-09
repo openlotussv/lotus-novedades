@@ -17,20 +17,20 @@
             "sha256": "b72c9776f978fec7bacd2403a427622509a6e0bf5b002abecf5ef80c798c8b8d"
         },
         {
-            "ruta": "noticias/2026-11-24_ff826976d1a6.png",
-            "titulo": "Mediplus - es un LOTUS AMIGO",
-            "descripcion": "Farmacia, cerca de ti!\r\nUbicada en El congo Santa Ana, con todo lo que necesites en medicina y mas!!",
-            "fecha": "2026-11-24",
-            "tamano": "small",
-            "sha256": "de6740b9d692b0d3f5a244fb28f62ccd3103b8a1910551ecc79866bbf659c586"
-        },
-        {
             "ruta": "anuncios/2026-12-08_86606839ff4b.png",
             "titulo": "F5 TIENE UN DESCUENTO APROVECHA!",
             "descripcion": "TENEMOS OFERTAS ESPECIALES PARA NAVIDAD!\r\nWHATSAPP - 77370216\r\nFACEBOOK\r\nhttps://www.facebook.com/F5consultoriamarketing",
             "fecha": "2026-12-08",
             "tamano": "small",
             "sha256": "79e25afbdcdac93a6819b5cdc2c02d99aa1055831e8eec93d1140852e12ec1b9"
+        },
+        {
+            "ruta": "noticias/2026-11-24_3edb0dc5e62c.png",
+            "titulo": "Mediplus - TODO LO QUE NECESITAS!",
+            "descripcion": "Farmacia, cerca de ti!\r\nUbicada en El Congo Santa Ana, con todo lo que necesites en medicina y mas!!",
+            "fecha": "2026-11-24",
+            "tamano": "small",
+            "sha256": "c67509e2e3e99fd8f93a61770be36f9bd3da1759c41ac2dc04cab5d4b55711fa"
         }
     ]
 }
