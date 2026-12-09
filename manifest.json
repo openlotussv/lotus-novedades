@@ -2,13 +2,6 @@
     "schema": 1,
     "items": [
         {
-            "ruta": "anuncios/2026-10-30_65b993dbc792.png",
-            "titulo": "Tercer recordatorio  | https://factura.gob.sv/ DTE 2.0",
-            "descripcion": "¿Está listo con los cambios de la Normativa de Cumplimiento de los DTE 2.0? Plazo cierra el 01 de diciembre 2026?\r\n\r\nla transmisión de sus Documentos Tributarios Electrónicos (DTE).\r\n\r\nLe recordamos que el próximo 01 de diciembre de 2026 vence el plazo oficial otorgado\r\n\r\npor el Ministerio de Hacienda para implementar las adecuaciones de la Normativa de\r\n\r\nCumplimiento de los DTE Versión 2.0. Esta medida es obligatoria para todos los\r\n\r\ncontribuyentes que utilizan la plataforma Sistema propio.",
-            "fecha": "2026-10-30",
-            "tamano": "wide"
-        },
-        {
             "ruta": "anuncios/2026-10-29_050961113d07.png",
             "titulo": "WHATSAPP - COMUNICATE!",
             "descripcion": "Contáctanos\r\n\r\n- No olvides comunicarte a nuestras redes sociales\r\n- FACEBOOK INSTAGRAM, TIKTOK, WHATSAPP.",
@@ -31,6 +24,14 @@
             "fecha": "2026-11-24",
             "tamano": "small",
             "sha256": "c67509e2e3e99fd8f93a61770be36f9bd3da1759c41ac2dc04cab5d4b55711fa"
+        },
+        {
+            "ruta": "anuncios/2026-10-30_65b993dbc792.png",
+            "titulo": "Tercer recordatorio  | https://factura.gob.sv/ DTE 2.0",
+            "descripcion": "¿Está listo con los cambios de la Normativa de Cumplimiento de los DTE 2.0? Plazo cierra el 01 de diciembre 2026?\r\n\r\nla transmisión de sus Documentos Tributarios Electrónicos (DTE).\r\n\r\nLe recordamos que el próximo 01 de diciembre de 2026 vence el plazo oficial otorgado\r\n\r\npor el Ministerio de Hacienda para implementar las adecuaciones de la Normativa de\r\n\r\nCumplimiento de los DTE Versión 2.0. Esta medida es obligatoria para todos los\r\n\r\ncontribuyentes que utilizan la plataforma Sistema propio.",
+            "fecha": "2026-12-09",
+            "tamano": "wide",
+            "sha256": "94b43ea0464c71757073756d9f23f281e0e922e71d09b771f3fa9b26e8e96ab4"
         }
     ]
 }
