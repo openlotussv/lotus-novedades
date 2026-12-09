@@ -25,12 +25,12 @@
             "sha256": "de6740b9d692b0d3f5a244fb28f62ccd3103b8a1910551ecc79866bbf659c586"
         },
         {
-            "ruta": "cambios/2026-10-28_d8524bf985e2.png",
-            "titulo": "Actualización v2.0.43,Mejoras de inventario.",
-            "descripcion": "Inventario: categorías configurables, corrección del selector de productos y migraciones; incluye mejoras Android.",
-            "fecha": "2026-12-03",
+            "ruta": "anuncios/2026-12-08_f8d2f854feae.png",
+            "titulo": "F5 TIENE UN DESCUENTO APROVECHA!",
+            "descripcion": "TENEMOS OFERTAS ESPECIALES PARA NAVIDAD!",
+            "fecha": "2026-12-08",
             "tamano": "wide",
-            "sha256": "690d181276572c29dd3402bb39e5f17ac03267aef79f422c7b615a1bcc6db2ec"
+            "sha256": "0dec03e65ef55757c344854bcc754c83a374e5299fd116426b138fa2129d3834"
         }
     ]
 }
