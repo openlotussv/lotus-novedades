@@ -32,6 +32,14 @@
             "fecha": "2026-12-09",
             "tamano": "wide",
             "sha256": "94b43ea0464c71757073756d9f23f281e0e922e71d09b771f3fa9b26e8e96ab4"
+        },
+        {
+            "ruta": "cambios/2026-10-28_d8524bf985e2.png",
+            "titulo": "Actualización v2.0.67",
+            "descripcion": "- Mejoras:\r\n  1. Inventario.\r\n  2. Notificaciones (Inventario)\r\n  3. Tickets ventas\r\n  4. Modulo nuevo pedidos y ordenes (paquete adicional)\r\n\r\nMejoras de rendimiento, fix a bug generales.",
+            "fecha": "2026-12-03",
+            "tamano": "wide",
+            "sha256": "690d181276572c29dd3402bb39e5f17ac03267aef79f422c7b615a1bcc6db2ec"
         }
     ]
 }
