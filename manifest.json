@@ -35,8 +35,8 @@
         },
         {
             "ruta": "cambios/2026-10-28_d8524bf985e2.png",
-            "titulo": "Actualización v2.0.67",
-            "descripcion": "- Mejoras:\r\n  1. Inventario.\r\n  2. Notificaciones (Inventario)\r\n  3. Tickets ventas\r\n  4. Modulo nuevo pedidos y ordenes (paquete adicional)\r\n\r\nMejoras de rendimiento, fix a bug generales.",
+            "titulo": "Actualización v2.0.73",
+            "descripcion": "- Mejoras:\r\n  1. Inventario.\r\n  2. Notificaciones (Inventario)\r\n  3. Tickets ventas\r\n  4. Modulo nuevo pedidos y ordenes (paquete adicional)\r\n  5. FIX a login\r\n\r\nMejoras de rendimiento, fix a bug generales.",
             "fecha": "2026-12-03",
             "tamano": "wide",
             "sha256": "690d181276572c29dd3402bb39e5f17ac03267aef79f422c7b615a1bcc6db2ec"
