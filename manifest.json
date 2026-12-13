@@ -35,7 +35,7 @@
         },
         {
             "ruta": "cambios/2026-10-28_d8524bf985e2.png",
-            "titulo": "Actualización v2.0.73",
+            "titulo": "Actualización v2.0.75",
             "descripcion": "- Mejoras:\r\n  1. Inventario.\r\n  2. Notificaciones (Inventario)\r\n  3. Tickets ventas\r\n  4. Modulo nuevo pedidos y ordenes (paquete adicional)\r\n  5. FIX a login\r\n\r\nMejoras de rendimiento, fix a bug generales.",
             "fecha": "2026-12-03",
             "tamano": "wide",
