@@ -35,8 +35,8 @@
         },
         {
             "ruta": "cambios/2026-10-28_d8524bf985e2.png",
-            "titulo": "Actualización v2.0.75",
-            "descripcion": "- Mejoras:\r\n  1. NUEVO MODULO DE PRODUCTOS VENDIDOS\r\n  2. Mejoras visuales",
+            "titulo": "Actualización v2.0.81",
+            "descripcion": "- Mejoras:\r\n  INVENTARIO.\r\n  UI/UX\r\n  MEJORAS EN MODOS DE FACTURACION",
             "fecha": "2026-12-03",
             "tamano": "wide",
             "sha256": "690d181276572c29dd3402bb39e5f17ac03267aef79f422c7b615a1bcc6db2ec"
