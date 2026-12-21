@@ -2,14 +2,6 @@
     "schema": 1,
     "items": [
         {
-            "ruta": "anuncios/2026-12-08_86606839ff4b.png",
-            "titulo": "F5 TIENE UN DESCUENTO APROVECHA!",
-            "descripcion": "TENEMOS OFERTAS ESPECIALES PARA NAVIDAD!\r\nWHATSAPP - 77370216\r\nFACEBOOK\r\nhttps://www.facebook.com/F5consultoriamarketing",
-            "fecha": "2026-12-08",
-            "tamano": "small",
-            "sha256": "79e25afbdcdac93a6819b5cdc2c02d99aa1055831e8eec93d1140852e12ec1b9"
-        },
-        {
             "ruta": "noticias/2026-11-24_3edb0dc5e62c.png",
             "titulo": "Mediplus - TODO LO QUE NECESITAS!",
             "descripcion": "Farmacia, cerca de ti!\r\nUbicada en El Congo Santa Ana, con todo lo que necesites en medicina y mas!!",
@@ -56,6 +48,14 @@
             "fecha": "2026-11-16",
             "tamano": "small",
             "sha256": "c78d1467af5065883ad599075dd433e76afbb7df87b3b543ea18d969818891cb"
+        },
+        {
+            "ruta": "noticias/2026-12-08_140c4efb2350.png",
+            "titulo": "F5 TIENE UN DESCUENTO APROVECHA!",
+            "descripcion": "TENEMOS OFERTAS ESPECIALES PARA NAVIDAD!\r\nWHATSAPP - 77370216\r\nFACEBOOK\r\nhttps://www.facebook.com/F5consultoriamarketing",
+            "fecha": "2026-12-08",
+            "tamano": "small",
+            "sha256": "79e25afbdcdac93a6819b5cdc2c02d99aa1055831e8eec93d1140852e12ec1b9"
         }
     ]
 }
