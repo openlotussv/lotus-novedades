@@ -40,6 +40,14 @@
             "fecha": "2026-12-03",
             "tamano": "wide",
             "sha256": "690d181276572c29dd3402bb39e5f17ac03267aef79f422c7b615a1bcc6db2ec"
+        },
+        {
+            "ruta": "anuncios/2026-12-21_1700a778ca3c.png",
+            "titulo": "Firma Electronica,  Seguridad, confianza y validez legal.",
+            "descripcion": "Sobre la Unidad de Firma Electrónica del Ministerio de Economía.\r\nEs la autoridad registradora y acreditadora raíz, y la competente para la acreditación, control y vigilancia de los proveedores de los servicios de certificación electrónica y de almacenamiento de documentos electrónicos, de conformidad con la Ley de Firma Electrónica, su reglamento, las normas y reglamentos técnicos correspondientes.\r\n\r\nLINK:\r\n\r\nhttps://firmaelectronica.economia.gob.sv/\r\n\r\nConoce mas!",
+            "fecha": "2026-12-21",
+            "tamano": "large",
+            "sha256": "0fe07219c00e645d3ce92caeeeb172595a2b6161f20f2e25f4c79564c6a4ba5a"
         }
     ]
 }
