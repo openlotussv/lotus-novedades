@@ -48,6 +48,14 @@
             "fecha": "2026-12-03",
             "tamano": "wide",
             "sha256": "b3397b4b112bdc44eb7e0628bb06b68e7b5f43a2d52f43359b5b1d7cc98b4f00"
+        },
+        {
+            "ruta": "anuncios/2026-12-20_308db2b0858a.png",
+            "titulo": "FIESTAS NAVIDEÑAS | SANTA ANA",
+            "descripcion": "Cierre de la Gira Navideña a lo grande, con una entrega histórica de más de 70 mil juguetes para los pequeños santanecos! 🎁\r\nEsta noche vivimos una jornada muy especial en Jardines de Santa Lucía, cantón Zacarías, donde la alegría de nuestros niños, el show de Santa Claus y muchas sonrisas fueron el broche de oro de estas maravillosas fechas.",
+            "fecha": "2026-12-20",
+            "tamano": "wide",
+            "sha256": "296bf8f85987d64667b28c8bbdc54d98bb338b7fb56039bda74bce3c1390294a"
         }
     ]
 }
