@@ -34,20 +34,20 @@
             "sha256": "94b43ea0464c71757073756d9f23f281e0e922e71d09b771f3fa9b26e8e96ab4"
         },
         {
-            "ruta": "cambios/2026-10-28_d8524bf985e2.png",
-            "titulo": "Actualización v2.0.81",
-            "descripcion": "- Mejoras:\r\n  INVENTARIO.\r\n  UI/UX\r\n  MEJORAS EN MODOS DE FACTURACION",
-            "fecha": "2026-12-03",
-            "tamano": "wide",
-            "sha256": "690d181276572c29dd3402bb39e5f17ac03267aef79f422c7b615a1bcc6db2ec"
-        },
-        {
             "ruta": "anuncios/2026-12-21_1700a778ca3c.png",
             "titulo": "Firma Electronica,  Seguridad, confianza y validez legal.",
             "descripcion": "Sobre la Unidad de Firma Electrónica del Ministerio de Economía.\r\nEs la autoridad registradora y acreditadora raíz, y la competente para la acreditación, control y vigilancia de los proveedores de los servicios de certificación electrónica y de almacenamiento de documentos electrónicos, de conformidad con la Ley de Firma Electrónica, su reglamento, las normas y reglamentos técnicos correspondientes.\r\n\r\nLINK:\r\n\r\nhttps://firmaelectronica.economia.gob.sv/\r\n\r\nConoce mas!",
             "fecha": "2026-12-21",
             "tamano": "large",
             "sha256": "0fe07219c00e645d3ce92caeeeb172595a2b6161f20f2e25f4c79564c6a4ba5a"
+        },
+        {
+            "ruta": "cambios/2026-12-03_29e924dd172f.png",
+            "titulo": "Actualización v2.0.92 Latest",
+            "descripcion": "- Mejoras:\r\n Mejoras en seguridad.\r\n Mejoras UX/UI\r\n Gestion de productos.",
+            "fecha": "2026-12-03",
+            "tamano": "wide",
+            "sha256": "b3397b4b112bdc44eb7e0628bb06b68e7b5f43a2d52f43359b5b1d7cc98b4f00"
         }
     ]
 }
