@@ -2,14 +2,6 @@
     "schema": 1,
     "items": [
         {
-            "ruta": "anuncios/2026-10-29_050961113d07.png",
-            "titulo": "WHATSAPP - COMUNICATE!",
-            "descripcion": "Contáctanos\r\n\r\n- No olvides comunicarte a nuestras redes sociales\r\n- FACEBOOK INSTAGRAM, TIKTOK, WHATSAPP.",
-            "fecha": "2026-11-16",
-            "tamano": "small",
-            "sha256": "b72c9776f978fec7bacd2403a427622509a6e0bf5b002abecf5ef80c798c8b8d"
-        },
-        {
             "ruta": "anuncios/2026-12-08_86606839ff4b.png",
             "titulo": "F5 TIENE UN DESCUENTO APROVECHA!",
             "descripcion": "TENEMOS OFERTAS ESPECIALES PARA NAVIDAD!\r\nWHATSAPP - 77370216\r\nFACEBOOK\r\nhttps://www.facebook.com/F5consultoriamarketing",
@@ -56,6 +48,14 @@
             "fecha": "2026-12-20",
             "tamano": "wide",
             "sha256": "296bf8f85987d64667b28c8bbdc54d98bb338b7fb56039bda74bce3c1390294a"
+        },
+        {
+            "ruta": "anuncios/2026-11-16_6f76b63ebd2c.png",
+            "titulo": "WHATSAPP - COMUNICATE!",
+            "descripcion": "Contáctanos\r\n\r\n- No olvides comunicarte a nuestras redes sociales\r\n- FACEBOOK INSTAGRAM, TIKTOK, WHATSAPP.",
+            "fecha": "2026-11-16",
+            "tamano": "small",
+            "sha256": "c78d1467af5065883ad599075dd433e76afbb7df87b3b543ea18d969818891cb"
         }
     ]
 }
